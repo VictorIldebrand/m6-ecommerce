@@ -1,5 +1,7 @@
 .git
 node_modules
-.env
+.env*
 coverage
+dist
+build
 *.log

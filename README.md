@@ -43,8 +43,8 @@ Para instalar dependências localmente e rodar checagens sem containers, execute
 
 Copie `.env.example` para `.env` para personalizar o ambiente local. As variáveis são:
 
-- `POSTGRES_DB`, `POSTGRES_USER` e `POSTGRES_PASSWORD`: banco e usuário locais do PostgreSQL.
-- `DATABASE_URL`: conexão Prisma; no Compose, o host é `db`.
+- `POSTGRES_DB`, `POSTGRES_USER` e `POSTGRES_PASSWORD`: banco e usuário locais do PostgreSQL. Se alterar esses valores no `.env`, atualize também `DATABASE_URL` para manter as credenciais e o nome do banco alinhados.
+- `DATABASE_URL`: conexão Prisma; no Compose, o host é `db`. Quando omitida do ambiente, o Compose a monta a partir dos valores `POSTGRES_*` configurados.
 - `API_PORT`: porta publicada da API, padrão `3000`.
 - `NODE_ENV`: ambiente do backend, padrão `development`.
 - `FRONTEND_PORT`: porta publicada pelo Nginx, padrão `8080`.

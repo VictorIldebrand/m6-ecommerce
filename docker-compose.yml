@@ -22,7 +22,7 @@ services:
     environment:
       NODE_ENV: ${NODE_ENV:-development}
       API_PORT: 3000
-      DATABASE_URL: ${DATABASE_URL:-postgresql://m6_local:local_only_password@db:5432/m6_ecommerce?schema=public}
+      DATABASE_URL: ${DATABASE_URL:-postgresql://${POSTGRES_USER:-m6_local}:${POSTGRES_PASSWORD:-local_only_password}@db:5432/${POSTGRES_DB:-m6_ecommerce}?schema=public}
     ports:
       - "${API_PORT:-3000}:3000"
     depends_on:
@@ -65,7 +65,7 @@ services:
     profiles: [test]
     environment:
       NODE_ENV: test
-      DATABASE_URL: ${DATABASE_URL:-postgresql://m6_local:local_only_password@db:5432/m6_ecommerce?schema=public}
+      DATABASE_URL: ${DATABASE_URL:-postgresql://${POSTGRES_USER:-m6_local}:${POSTGRES_PASSWORD:-local_only_password}@db:5432/${POSTGRES_DB:-m6_ecommerce}?schema=public}
     depends_on:
       db:
         condition: service_healthy
