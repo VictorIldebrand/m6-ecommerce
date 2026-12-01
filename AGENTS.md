@@ -6,7 +6,7 @@ Este repositório contém o e-commerce didático do Módulo 6. O scaffolding ini
 
 ## Stack aprovada
 
-- Backend: JavaScript ES Modules, Node.js 24 LTS e Express.
+- Backend: JavaScript ES Modules, Node.js 24.22.1 e Express.
 - Frontend: HTML, CSS e JavaScript vanilla, sem framework de UI.
 - Persistência: PostgreSQL 18 com Prisma.
 - Pacotes independentes em backend/, frontend/ e e2e/, cada um com package.json e package-lock.json; a raiz mantém scripts npm, sem workspaces.
@@ -54,6 +54,7 @@ Este repositório contém o e-commerce didático do Módulo 6. O scaffolding ini
 - Testes de interface podem simular carregando, vazio e erro sem alterar o banco.
 - Não alegue validação sem executar os comandos e observar os resultados.
 - Use ESLint e Prettier conforme scripts dos pacotes.
+- Fixe Node.js em 24.22.1 no backend, nos runners e na documentação de setup.
 - Não execute testes nesta etapa sem solicitação do usuário; ao executar, relate os resultados observados.
 
 ## Convenções

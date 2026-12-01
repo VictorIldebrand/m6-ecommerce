@@ -1,0 +1,139 @@
+:root {
+  color-scheme: light;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  color: #192324;
+  background: #f5f7f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  min-width: 320px;
+  margin: 0;
+}
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem max(calc((100vw - 1120px) / 2), 1.25rem);
+  background: #183b37;
+  color: #f7faf8;
+}
+.brand {
+  color: inherit;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  text-decoration: none;
+}
+.brand span {
+  color: #b5e6a1;
+}
+.site-header p {
+  margin: 0;
+  color: #d2e1dc;
+  font-size: 0.9rem;
+}
+.container {
+  width: min(1120px, calc(100% - 2.5rem));
+  margin: 0 auto;
+}
+.intro {
+  padding: 4rem 0 2rem;
+}
+.eyebrow {
+  margin: 0 0 0.7rem;
+  color: #3d795f;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+h1 {
+  max-width: 650px;
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+}
+.intro > p:last-child {
+  margin: 1rem 0 0;
+  color: #60706b;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 1rem;
+  padding-bottom: 4rem;
+}
+.product-card {
+  display: flex;
+  min-height: 220px;
+  flex-direction: column;
+  padding: 1.35rem;
+  border: 1px solid #e1e8e2;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 6px 22px rgb(28 58 43 / 4%);
+}
+.product-card h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+}
+.product-card p {
+  margin: 0;
+  color: #63716c;
+  line-height: 1.55;
+}
+.product-meta {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 1.5rem;
+}
+.product-price {
+  color: #205c46;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.product-stock {
+  color: #6a7772;
+  font-size: 0.78rem;
+  text-align: right;
+}
+.state-message {
+  padding: 2rem 0 4rem;
+  color: #596b65;
+}
+.state-message[data-state='error'] {
+  color: #a33d35;
+}
+footer {
+  padding: 1.25rem;
+  border-top: 1px solid #e1e8e2;
+  color: #75817c;
+  font-size: 0.8rem;
+  text-align: center;
+}
+@media (max-width: 560px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .intro {
+    padding-top: 3rem;
+  }
+}

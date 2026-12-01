@@ -7,3 +7,14 @@ dist/
 build/
 coverage/
 *.log
+playwright-report/
+test-results/
+.nyc_output/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+tmp/
+.next/

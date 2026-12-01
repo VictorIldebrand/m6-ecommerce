@@ -1,0 +1,38 @@
+{
+  "name": "m6-ecommerce-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.22.1"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "db:migrate": "prisma migrate deploy",
+    "db:seed": "prisma db seed",
+    "db:deploy-seed": "npm run db:migrate && npm run db:seed",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:api": "vitest run tests/api",
+    "test:all": "vitest run",
+    "lint": "eslint .",
+    "format:check": "prettier --check .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.0",
+    "express": "5.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.14.0",
+    "globals": "16.4.0",
+    "prettier": "3.6.2",
+    "prisma": "6.19.0",
+    "supertest": "7.1.4",
+    "vitest": "3.2.4"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
+  }
+}
